@@ -1,0 +1,39 @@
+<yoursporthtml>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Académie YourSport</title>
+
+    <style>
+
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 40px; }
+
+        h1 { color: #26619C; }
+
+        p { max-width: 600px; }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Welcome to YourSport the sports academy</h1>
+
+    <p><strong>YourSport</strong> is the sports academy you need. You can find all the sports you want. With the teachers who will follow you throughout your scholarship. This academy is for children around the world and is specialized for students with difficulties in any subject; the teachers will be there to help you.</p>
+
+    <p><strong>YourSport</strong> will be in Saclay 91400 in France and the price of this academy including accommodation and meals is 6000 £ per year.</p>
+
+    <p>For the promotion: if you have children who love their sports and their studies whatever their level, the YourSport academy is made for you.</p>
+
+    <p>For more information go to YourSport.</p>
+
+</body>
+
+</html>
